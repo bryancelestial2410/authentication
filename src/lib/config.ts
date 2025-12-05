@@ -1,0 +1,1 @@
+export const API_BASE ='https://first-ej1b.onrender.com/auth';
